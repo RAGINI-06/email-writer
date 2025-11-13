@@ -1,0 +1,14 @@
+<component name="ProjectRunConfigurationManager">
+  <configuration default="false" name="EmailWriterSbApplication" type="Application" factoryName="Application">
+    <option name="ALTERNATIVE_JRE_PATH" value="openjdk-24" />
+    <option name="ALTERNATIVE_JRE_PATH_ENABLED" value="true" />
+    <envs>
+      <env name="GEMINI_KEY" value="AIzaSyCvRcMrFwGIEanJrVGjnESq8Q1IgfcQLiQ " />
+      <env name="GEMINI_URL" value="https://generativelanguage.googleapis.com/v1beta/models/gemini-2.0-flash:generateContent" />
+    </envs>
+    <option name="MAIN_CLASS_NAME" value="com.email.writer.EmailWriterSbApplication" />
+    <method v="2">
+      <option name="Make" enabled="true" />
+    </method>
+  </configuration>
+</component>
